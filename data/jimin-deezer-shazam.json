@@ -1,92 +1,20 @@
 {
-  "updatedAt": "19/06/2026, 22:30:21 KST",
-  "totalEntries": 12,
+  "updatedAt": "22/12/2026, 23:47:05 KST",
+  "totalEntries": 4,
   "deezer": [
     {
       "title": "Who",
-      "country": "Japan",
-      "rank": 1,
-      "movement": "=",
-      "type": "single",
-      "isTop1": true
-    },
-    {
-      "title": "Who",
-      "country": "Philippines",
-      "rank": 1,
-      "movement": "=",
-      "type": "single",
-      "isTop1": true
-    },
-    {
-      "title": "Who",
-      "country": "Singapore",
-      "rank": 1,
-      "movement": "+4",
-      "type": "single",
-      "isTop1": true
-    },
-    {
-      "title": "Who",
       "country": "Argentina",
-      "rank": 2,
-      "movement": "=",
-      "type": "single",
-      "isTop1": false
-    },
-    {
-      "title": "Who",
-      "country": "Philippines",
-      "rank": 20,
-      "movement": "-15",
-      "type": "single",
-      "isTop1": false
-    },
-    {
-      "title": "Who",
-      "country": "Austria",
-      "rank": 21,
-      "movement": "-2",
-      "type": "single",
-      "isTop1": false
-    },
-    {
-      "title": "Who",
-      "country": "Philippines",
-      "rank": 26,
-      "movement": "-22",
-      "type": "single",
-      "isTop1": false
-    },
-    {
-      "title": "Who",
-      "country": "Philippines",
-      "rank": 51,
-      "movement": "-43",
-      "type": "single",
-      "isTop1": false
-    },
-    {
-      "title": "Like Crazy",
-      "country": "Japan",
-      "rank": 2,
-      "movement": "=",
-      "type": "single",
-      "isTop1": false
-    },
-    {
-      "title": "Like Crazy",
-      "country": "Argentina",
-      "rank": 3,
-      "movement": "=",
-      "type": "single",
-      "isTop1": false
-    },
-    {
-      "title": "Be Mine",
-      "country": "Japan",
       "rank": 3,
       "movement": "+2",
+      "type": "single",
+      "isTop1": false
+    },
+    {
+      "title": "Who",
+      "country": "Ukraine",
+      "rank": 46,
+      "movement": "NE",
       "type": "single",
       "isTop1": false
     }
@@ -95,8 +23,16 @@
     {
       "title": "Who",
       "country": "Japan",
+      "rank": 58,
+      "movement": "-12",
+      "type": "single",
+      "isTop1": false
+    },
+    {
+      "title": "Christmas Love",
+      "country": "Singapore",
       "rank": 68,
-      "movement": "+9",
+      "movement": "+21",
       "type": "single",
       "isTop1": false
     }
@@ -105,17 +41,11 @@
     {
       "title": "Who",
       "type": "single",
-      "deezerTop1": 3,
-      "shazamTop1": 0
-    },
-    {
-      "title": "Like Crazy",
-      "type": "single",
       "deezerTop1": 0,
       "shazamTop1": 0
     },
     {
-      "title": "Be Mine",
+      "title": "Christmas Love",
       "type": "single",
       "deezerTop1": 0,
       "shazamTop1": 0
