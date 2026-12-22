@@ -18,7 +18,7 @@ jobs:
       - name: Checkout Dapur (shazam-private)
         uses: actions/checkout@v4
         with:
-          repository: wonytest0-dev/shazam-private
+          repository: liapjm/shazam-priv
           path: shazam-private
           token: ${{ secrets.PAT_SHAZAM }}
 
