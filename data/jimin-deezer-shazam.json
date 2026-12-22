@@ -1,0 +1,124 @@
+{
+  "updatedAt": "19/06/2026, 22:30:21 KST",
+  "totalEntries": 12,
+  "deezer": [
+    {
+      "title": "Who",
+      "country": "Japan",
+      "rank": 1,
+      "movement": "=",
+      "type": "single",
+      "isTop1": true
+    },
+    {
+      "title": "Who",
+      "country": "Philippines",
+      "rank": 1,
+      "movement": "=",
+      "type": "single",
+      "isTop1": true
+    },
+    {
+      "title": "Who",
+      "country": "Singapore",
+      "rank": 1,
+      "movement": "+4",
+      "type": "single",
+      "isTop1": true
+    },
+    {
+      "title": "Who",
+      "country": "Argentina",
+      "rank": 2,
+      "movement": "=",
+      "type": "single",
+      "isTop1": false
+    },
+    {
+      "title": "Who",
+      "country": "Philippines",
+      "rank": 20,
+      "movement": "-15",
+      "type": "single",
+      "isTop1": false
+    },
+    {
+      "title": "Who",
+      "country": "Austria",
+      "rank": 21,
+      "movement": "-2",
+      "type": "single",
+      "isTop1": false
+    },
+    {
+      "title": "Who",
+      "country": "Philippines",
+      "rank": 26,
+      "movement": "-22",
+      "type": "single",
+      "isTop1": false
+    },
+    {
+      "title": "Who",
+      "country": "Philippines",
+      "rank": 51,
+      "movement": "-43",
+      "type": "single",
+      "isTop1": false
+    },
+    {
+      "title": "Like Crazy",
+      "country": "Japan",
+      "rank": 2,
+      "movement": "=",
+      "type": "single",
+      "isTop1": false
+    },
+    {
+      "title": "Like Crazy",
+      "country": "Argentina",
+      "rank": 3,
+      "movement": "=",
+      "type": "single",
+      "isTop1": false
+    },
+    {
+      "title": "Be Mine",
+      "country": "Japan",
+      "rank": 3,
+      "movement": "+2",
+      "type": "single",
+      "isTop1": false
+    }
+  ],
+  "shazam": [
+    {
+      "title": "Who",
+      "country": "Japan",
+      "rank": 68,
+      "movement": "+9",
+      "type": "single",
+      "isTop1": false
+    }
+  ],
+  "summary": [
+    {
+      "title": "Who",
+      "type": "single",
+      "deezerTop1": 3,
+      "shazamTop1": 0
+    },
+    {
+      "title": "Like Crazy",
+      "type": "single",
+      "deezerTop1": 0,
+      "shazamTop1": 0
+    },
+    {
+      "title": "Be Mine",
+      "type": "single",
+      "deezerTop1": 0,
+      "shazamTop1": 0
+    }
+  ]
+}
