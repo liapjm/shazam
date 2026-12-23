@@ -1,19 +1,19 @@
 {
-  "updatedAt": "23/12/2026, 17:00:37 KST",
+  "updatedAt": "23/12/2026, 18:48:22 KST",
   "totalEntries": 4,
   "deezer": [
     {
       "title": "Who",
       "country": "Argentina",
-      "rank": 3,
-      "movement": "+2",
+      "rank": 2,
+      "movement": "+3",
       "type": "single",
       "isTop1": false
     },
     {
-      "title": "Who",
-      "country": "Ukraine",
-      "rank": 46,
+      "title": "Christmas Love",
+      "country": "Argentina",
+      "rank": 21,
       "movement": "NE",
       "type": "single",
       "isTop1": false
