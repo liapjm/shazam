@@ -1,6 +1,6 @@
 {
-  "updatedAt": "24/12/2026, 15:56:11 KST",
-  "totalEntries": 5,
+  "updatedAt": "24/12/2026, 17:02:50 KST",
+  "totalEntries": 4,
   "deezer": [
     {
       "title": "Who",
@@ -17,14 +17,6 @@
       "movement": "NE",
       "type": "single",
       "isTop1": false
-    },
-    {
-      "title": "Closer Than This",
-      "country": "Argentina",
-      "rank": 26,
-      "movement": "+18",
-      "type": "single",
-      "isTop1": false
     }
   ],
   "shazam": [
@@ -32,15 +24,15 @@
       "title": "Who",
       "country": "Japan",
       "rank": 74,
-      "movement": "-16",
+      "movement": "=",
       "type": "single",
       "isTop1": false
     },
     {
       "title": "Christmas Love",
       "country": "Singapore",
-      "rank": 71,
-      "movement": "-3",
+      "rank": 76,
+      "movement": "-5",
       "type": "single",
       "isTop1": false
     }
@@ -54,12 +46,6 @@
     },
     {
       "title": "Christmas Love",
-      "type": "single",
-      "deezerTop1": 0,
-      "shazamTop1": 0
-    },
-    {
-      "title": "Closer Than This",
       "type": "single",
       "deezerTop1": 0,
       "shazamTop1": 0
