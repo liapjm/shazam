@@ -1,5 +1,5 @@
 {
-  "updatedAt": "25/12/2026, 15:58:03 KST",
+  "updatedAt": "25/12/2026, 17:08:08 KST",
   "totalEntries": 4,
   "deezer": [
     {
@@ -23,16 +23,16 @@
     {
       "title": "Who",
       "country": "Japan",
-      "rank": 74,
-      "movement": "=",
+      "rank": 62,
+      "movement": "+12",
       "type": "single",
       "isTop1": false
     },
     {
       "title": "Christmas Love",
       "country": "Singapore",
-      "rank": 76,
-      "movement": "-5",
+      "rank": 75,
+      "movement": "+1",
       "type": "single",
       "isTop1": false
     }
