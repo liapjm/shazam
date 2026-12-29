@@ -1,6 +1,6 @@
 {
-  "updatedAt": "28/12/2026, 20:44:45 KST",
-  "totalEntries": 5,
+  "updatedAt": "29/12/2026, 14:47:09 KST",
+  "totalEntries": 4,
   "deezer": [
     {
       "title": "Who",
@@ -14,14 +14,6 @@
       "title": "Christmas Love",
       "country": "Argentina",
       "rank": 77,
-      "movement": "NE",
-      "type": "single",
-      "isTop1": false
-    },
-    {
-      "title": "Be Mine",
-      "country": "Argentina",
-      "rank": 19,
       "movement": "NE",
       "type": "single",
       "isTop1": false
@@ -54,12 +46,6 @@
     },
     {
       "title": "Christmas Love",
-      "type": "single",
-      "deezerTop1": 0,
-      "shazamTop1": 0
-    },
-    {
-      "title": "Be Mine",
       "type": "single",
       "deezerTop1": 0,
       "shazamTop1": 0
