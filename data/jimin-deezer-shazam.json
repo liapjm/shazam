@@ -1,12 +1,12 @@
 {
-  "updatedAt": "30/12/2026, 17:06:56 KST",
+  "updatedAt": "30/12/2026, 18:47:00 KST",
   "totalEntries": 5,
   "deezer": [
     {
       "title": "Who",
       "country": "Argentina",
       "rank": 1,
-      "movement": "+2",
+      "movement": "=",
       "type": "single",
       "isTop1": true
     },
@@ -14,15 +14,15 @@
       "title": "Christmas Love",
       "country": "Argentina",
       "rank": 5,
-      "movement": "+72",
+      "movement": "=",
       "type": "single",
       "isTop1": false
     },
     {
       "title": "Closer Than This",
       "country": "Argentina",
-      "rank": 4,
-      "movement": "+30",
+      "rank": 3,
+      "movement": "+1",
       "type": "single",
       "isTop1": false
     }
