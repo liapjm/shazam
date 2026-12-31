@@ -1,5 +1,5 @@
 {
-  "updatedAt": "31/12/2026, 16:00:00 KST",
+  "updatedAt": "31/12/2026, 17:12:22 KST",
   "totalEntries": 3,
   "deezer": [
     {
@@ -23,8 +23,8 @@
     {
       "title": "Who",
       "country": "Japan",
-      "rank": 33,
-      "movement": "+4",
+      "rank": 34,
+      "movement": "-1",
       "type": "single",
       "isTop1": false
     }
